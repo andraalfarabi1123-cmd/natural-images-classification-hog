@@ -26,11 +26,11 @@ E. Feature Extraction Pipeline
 - Feature Scaling: Normalized via StandardScaler fitted strictly on augmented training vectors.
 
 F. Model Benchmarking & Performance
-| Model | Hyperparameter Configuration | Train Accuracy | Test Accuracy |
-| :--- | :--- | :---: | :---: |
-| **K-Nearest Neighbors (KNN)** | `n_neighbors=5, metric='euclidean'` | 92.41% | 88.04% |
-| **Random Forest** | `n_estimators=100, random_state=42` | 100.0% | 92.10% |
-| **SVM (Best Classifier)** | `kernel='rbf', C=10.0, gamma='scale'` | **99.88%** | **93.99%** |
+| Model | Hyperparameters | Test Accuracy | Macro Avg F1 | Weighted Avg F1 |
+| :--- | :--- | :---: | :---: | :---: |
+| **K-Nearest Neighbors (KNN)** | `n_neighbors=5, metric='euclidean'` | 68.26% | 0.68 | 0.69 |
+| **Random Forest** | `n_estimators=100, random_state=42` | 83.77% | 0.82 | 0.83 |
+| **SVM (Best Classifier)** | `kernel='rbf', C=10.0, gamma='scale'` | **86.01%** | **0.85** | **0.86** |
 
 ---
 
